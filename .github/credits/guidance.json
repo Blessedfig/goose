@@ -1,0 +1,12 @@
+{
+  "_about": "Credits settings. \"items\" are Christian's key rules and ideas for this project (themes only: no names, money or private notes): {\"date\":\"YYYY-MM-DD\",\"t\":\"short title\",\"s\":\"one or two sentences\"}. \"areas\" renames top-level folders for the By part chart. The Credits workflow rebuilds credits.html on the next push.",
+  "project": "Goose Goose",
+  "who": "Christian",
+  "areas": {
+    "site pages": "Website pages and pictures",
+    "img/": "Pictures",
+    "op/": "Op",
+    ".github/": "Automation"
+  },
+  "items": []
+}
