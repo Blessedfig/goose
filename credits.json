@@ -1,0 +1,36 @@
+{
+ "project": "Goose Goose",
+ "who": "Christian",
+ "asOf": "2026-11-08",
+ "from": "2026-11-08",
+ "totals": {
+  "changes": 6,
+  "prs": 0,
+  "sessions": 0,
+  "days": 1,
+  "guidance": 0
+ },
+ "byMonth": [
+  {
+   "m": "2026-11",
+   "changes": 6,
+   "prs": 0,
+   "sessions": 0
+  }
+ ],
+ "byArea": [
+  {
+   "t": "Pictures",
+   "changes": 2
+  },
+  {
+   "t": "Op",
+   "changes": 2
+  },
+  {
+   "t": "Website pages and pictures",
+   "changes": 2
+  }
+ ],
+ "guidance": []
+}
